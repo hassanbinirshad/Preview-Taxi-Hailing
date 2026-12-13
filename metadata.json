@@ -1,0 +1,6 @@
+{
+  "name": "Namaste Taxis",
+  "description": "Synchronized Passenger, Driver, and Admin Dispatch taxi booking platform with live OpenStreetMap tracking.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
